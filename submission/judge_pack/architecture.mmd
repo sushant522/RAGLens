@@ -1,0 +1,21 @@
+flowchart TD
+    A[PDF documents] --> B[PyMuPDF page extraction]
+    B --> C[Recursive chunking with page metadata]
+    C --> D[Sentence Transformers embeddings]
+    D --> E[FAISS semantic index]
+    C --> F[BM25 keyword index]
+    Q[User question] --> G[Query embedding and semantic search]
+    Q --> H[BM25 keyword search]
+    E --> G
+    F --> H
+    G --> I[Reciprocal Rank Fusion]
+    H --> I
+    I --> J[Top-K evidence chunks]
+    J --> K[Groq GPT-OSS / HF Inference / optional Gemini]
+    K --> L[Answer with citations or abstention]
+    L --> M[Streamlit UI: sources, evidence, latency]
+    C --> N[Labelled benchmark]
+    I --> O[Retrieval metrics]
+    L --> P[Answer / abstention / citation proxies]
+    O --> R[JSON + CSV evaluation reports]
+    P --> R

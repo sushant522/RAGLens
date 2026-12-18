@@ -1,0 +1,35 @@
+
+# Document processing
+PyMuPDF>=1.24.0
+
+# Text chunking
+langchain-text-splitters>=0.2.0
+
+# Embeddings and machine learning
+sentence-transformers>=3.0.0
+
+# Vector database
+faiss-cpu>=1.8.0
+
+# Hugging Face integration
+huggingface-hub>=0.27.0
+
+# Gemini API integration
+google-genai>=1.0.0
+
+# Application
+streamlit>=1.40.0
+
+# Data processing and visualization
+numpy>=1.26.0
+pandas>=2.2.0
+plotly>=5.24.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Testing
+pytest>=8.0.0
+
+# Groq API provider
+groq>=0.11.0

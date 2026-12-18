@@ -1,0 +1,46 @@
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Generated vector indexes
+data/index/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Evaluation outputs
+reports/
+.env
+venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]

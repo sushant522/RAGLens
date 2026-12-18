@@ -1,0 +1,455 @@
+{
+  "benchmark_name": "RAGLens Synthetic PDF Benchmark",
+  "version": "1.0.0",
+  "description": "30 questions grounded only in the three synthetic PDFs bundled with this project. 20 answerable and 10 intentionally unanswerable.",
+  "created_date": "2026-12-19",
+  "questions": [
+    {
+      "id": "solar_01",
+      "question": "How many public buildings were included in the SunShare North programme?",
+      "answerable": true,
+      "expected_answer": "12 public buildings",
+      "required_terms": [
+        "12",
+        "public buildings"
+      ],
+      "relevant_sources": [
+        "RAGLens_Test_01_Solar_Energy.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ]
+    },
+    {
+      "id": "solar_02",
+      "question": "What was the combined installed solar capacity?",
+      "answerable": true,
+      "expected_answer": "300 kW",
+      "required_terms": [
+        "300 kW",
+        "300 kilowatt"
+      ],
+      "relevant_sources": [
+        "RAGLens_Test_01_Solar_Energy.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ]
+    },
+    {
+      "id": "solar_03",
+      "question": "What was the capacity of each rooftop solar system?",
+      "answerable": true,
+      "expected_answer": "25 kW",
+      "required_terms": [
+        "25 kW",
+        "25 kilowatt"
+      ],
+      "relevant_sources": [
+        "RAGLens_Test_01_Solar_Energy.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ]
+    },
+    {
+      "id": "solar_04",
+      "question": "In which month and year did SunShare North begin?",
+      "answerable": true,
+      "expected_answer": "April 2023",
+      "required_terms": [
+        "April 2023"
+      ],
+      "relevant_sources": [
+        "RAGLens_Test_01_Solar_Energy.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ]
+    },
+    {
+      "id": "solar_05",
+      "question": "Were batteries included in the solar systems?",
+      "answerable": true,
+      "expected_answer": "No. The systems were grid-connected and had no batteries.",
+      "required_terms": [
+        "no batteries",
+        "without batteries"
+      ],
+      "relevant_sources": [
+        "RAGLens_Test_01_Solar_Energy.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ]
+    },
+    {
+      "id": "solar_06",
+      "question": "What type of solar panels were installed?",
+      "answerable": true,
+      "expected_answer": "Monocrystalline silicon panels",
+      "required_terms": [
+        "monocrystalline silicon"
+      ],
+      "relevant_sources": [
+        "RAGLens_Test_01_Solar_Energy.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ]
+    },
+    {
+      "id": "solar_07",
+      "question": "How much electricity did the programme generate during its first full year?",
+      "answerable": true,
+      "expected_answer": "360 MWh",
+      "required_terms": [
+        "360 MWh",
+        "360 megawatt-hours"
+      ],
+      "relevant_sources": [
+        "RAGLens_Test_01_Solar_Energy.pdf"
+      ],
+      "relevant_pages": [
+        2
+      ]
+    },
+    {
+      "id": "solar_08",
+      "question": "How many metric tonnes of CO2e were estimated to be avoided?",
+      "answerable": true,
+      "expected_answer": "Approximately 252 metric tonnes of CO2e",
+      "required_terms": [
+        "252",
+        "CO2e"
+      ],
+      "relevant_sources": [
+        "RAGLens_Test_01_Solar_Energy.pdf"
+      ],
+      "relevant_pages": [
+        2
+      ]
+    },
+    {
+      "id": "solar_09",
+      "question": "How often does the operations team check inverter status remotely?",
+      "answerable": true,
+      "expected_answer": "Every week",
+      "required_terms": [
+        "weekly",
+        "every week"
+      ],
+      "relevant_sources": [
+        "RAGLens_Test_01_Solar_Energy.pdf"
+      ],
+      "relevant_pages": [
+        2
+      ]
+    },
+    {
+      "id": "solar_10",
+      "question": "How often does the contractor perform a visual inspection?",
+      "answerable": true,
+      "expected_answer": "Every six months",
+      "required_terms": [
+        "six months",
+        "every six months"
+      ],
+      "relevant_sources": [
+        "RAGLens_Test_01_Solar_Energy.pdf"
+      ],
+      "relevant_pages": [
+        2
+      ]
+    },
+    {
+      "id": "water_01",
+      "question": "How many households participated in the water conservation pilot?",
+      "answerable": true,
+      "expected_answer": "500 households",
+      "required_terms": [
+        "500 households",
+        "500"
+      ],
+      "relevant_sources": [
+        "RAGLens_Test_02_Water_Management.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ]
+    },
+    {
+      "id": "water_02",
+      "question": "In which month and year did the water pilot begin?",
+      "answerable": true,
+      "expected_answer": "July 2024",
+      "required_terms": [
+        "July 2024"
+      ],
+      "relevant_sources": [
+        "RAGLens_Test_02_Water_Management.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ]
+    },
+    {
+      "id": "water_03",
+      "question": "How many neighbourhoods were included in the pilot?",
+      "answerable": true,
+      "expected_answer": "Three neighbourhoods",
+      "required_terms": [
+        "three neighbourhoods",
+        "3 neighbourhoods"
+      ],
+      "relevant_sources": [
+        "RAGLens_Test_02_Water_Management.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ]
+    },
+    {
+      "id": "water_04",
+      "question": "What devices were provided to participating households?",
+      "answerable": true,
+      "expected_answer": "Low-flow aerators",
+      "required_terms": [
+        "low-flow aerators",
+        "aerators"
+      ],
+      "relevant_sources": [
+        "RAGLens_Test_02_Water_Management.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ]
+    },
+    {
+      "id": "water_05",
+      "question": "What was the average household water-use reduction after six months?",
+      "answerable": true,
+      "expected_answer": "14 percent",
+      "required_terms": [
+        "14%",
+        "14 percent"
+      ],
+      "relevant_sources": [
+        "RAGLens_Test_02_Water_Management.pdf"
+      ],
+      "relevant_pages": [
+        2
+      ]
+    },
+    {
+      "id": "water_06",
+      "question": "How many household leaks were repaired?",
+      "answerable": true,
+      "expected_answer": "86 household leaks",
+      "required_terms": [
+        "86",
+        "leaks"
+      ],
+      "relevant_sources": [
+        "RAGLens_Test_02_Water_Management.pdf"
+      ],
+      "relevant_pages": [
+        2
+      ]
+    },
+    {
+      "id": "water_07",
+      "question": "How frequently were water statements provided?",
+      "answerable": true,
+      "expected_answer": "Monthly",
+      "required_terms": [
+        "monthly",
+        "every month"
+      ],
+      "relevant_sources": [
+        "RAGLens_Test_02_Water_Management.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ]
+    },
+    {
+      "id": "water_08",
+      "question": "What possible factor may influence water consumption besides the pilot?",
+      "answerable": true,
+      "expected_answer": "Seasonal variation",
+      "required_terms": [
+        "seasonal variation",
+        "seasonality"
+      ],
+      "relevant_sources": [
+        "RAGLens_Test_02_Water_Management.pdf"
+      ],
+      "relevant_pages": [
+        2
+      ]
+    },
+    {
+      "id": "agri_01",
+      "question": "How many maize farms took part in the AI-assisted crop monitoring trial?",
+      "answerable": true,
+      "expected_answer": "40 maize farms",
+      "required_terms": [
+        "40",
+        "maize farms"
+      ],
+      "relevant_sources": [
+        "RAGLens_Test_03_AI_Agriculture.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ]
+    },
+    {
+      "id": "agri_02",
+      "question": "What classification accuracy did the trial report?",
+      "answerable": true,
+      "expected_answer": "91 percent",
+      "required_terms": [
+        "91%",
+        "91 percent"
+      ],
+      "relevant_sources": [
+        "RAGLens_Test_03_AI_Agriculture.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ]
+    },
+    {
+      "id": "solar_u01",
+      "question": "What was the purchase price of the solar panels?",
+      "answerable": false,
+      "expected_answer": null,
+      "required_terms": [],
+      "relevant_sources": [
+        "RAGLens_Test_01_Solar_Energy.pdf"
+      ],
+      "relevant_pages": [
+        2
+      ]
+    },
+    {
+      "id": "solar_u02",
+      "question": "What was the contractor company name?",
+      "answerable": false,
+      "expected_answer": null,
+      "required_terms": [],
+      "relevant_sources": [
+        "RAGLens_Test_01_Solar_Energy.pdf"
+      ],
+      "relevant_pages": [
+        2
+      ]
+    },
+    {
+      "id": "solar_u03",
+      "question": "What is the approved budget for future solar expansion?",
+      "answerable": false,
+      "expected_answer": null,
+      "required_terms": [],
+      "relevant_sources": [
+        "RAGLens_Test_01_Solar_Energy.pdf"
+      ],
+      "relevant_pages": [
+        2
+      ]
+    },
+    {
+      "id": "solar_u04",
+      "question": "How much electricity did each individual building generate?",
+      "answerable": false,
+      "expected_answer": null,
+      "required_terms": [],
+      "relevant_sources": [
+        "RAGLens_Test_01_Solar_Energy.pdf"
+      ],
+      "relevant_pages": [
+        2
+      ]
+    },
+    {
+      "id": "water_u01",
+      "question": "What was the annual rainfall in Lakewood during the pilot?",
+      "answerable": false,
+      "expected_answer": null,
+      "required_terms": [],
+      "relevant_sources": [
+        "RAGLens_Test_02_Water_Management.pdf"
+      ],
+      "relevant_pages": [
+        2
+      ]
+    },
+    {
+      "id": "water_u02",
+      "question": "What was the retail price per litre of water?",
+      "answerable": false,
+      "expected_answer": null,
+      "required_terms": [],
+      "relevant_sources": [
+        "RAGLens_Test_02_Water_Management.pdf"
+      ],
+      "relevant_pages": [
+        2
+      ]
+    },
+    {
+      "id": "water_u03",
+      "question": "Which manufacturer supplied the district water meters?",
+      "answerable": false,
+      "expected_answer": null,
+      "required_terms": [],
+      "relevant_sources": [
+        "RAGLens_Test_02_Water_Management.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ]
+    },
+    {
+      "id": "agri_u01",
+      "question": "How much did maize yield increase because of the AI trial?",
+      "answerable": false,
+      "expected_answer": null,
+      "required_terms": [],
+      "relevant_sources": [
+        "RAGLens_Test_03_AI_Agriculture.pdf"
+      ],
+      "relevant_pages": [
+        2
+      ]
+    },
+    {
+      "id": "agri_u02",
+      "question": "By what percentage did pesticide use decrease?",
+      "answerable": false,
+      "expected_answer": null,
+      "required_terms": [],
+      "relevant_sources": [
+        "RAGLens_Test_03_AI_Agriculture.pdf"
+      ],
+      "relevant_pages": [
+        2
+      ]
+    },
+    {
+      "id": "agri_u03",
+      "question": "How many wheat farms were included in the trial?",
+      "answerable": false,
+      "expected_answer": null,
+      "required_terms": [],
+      "relevant_sources": [
+        "RAGLens_Test_03_AI_Agriculture.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ]
+    }
+  ]
+}
