@@ -1,0 +1,35 @@
+{
+  "project": "RAGLens",
+  "report_type": "aggregate_retrieval_benchmark_summary",
+  "dataset": "data/evaluation/benchmark_50.json",
+  "corpus": {
+    "document_count": 3,
+    "document_type": "synthetic PDF test documents",
+    "real_research_paper_corpus_evaluated": false
+  },
+  "benchmark": {
+    "total_questions": 50,
+    "answerable_questions": 40,
+    "unanswerable_questions": 10
+  },
+  "configuration": {
+    "retrieval_mode": "hybrid",
+    "semantic_retrieval": "FAISS",
+    "keyword_retrieval": "BM25",
+    "rank_fusion": "Reciprocal Rank Fusion (RRF)",
+    "top_k": 5,
+    "generation_skipped": true
+  },
+  "metrics": {
+    "hit_rate_at_5": 1.0,
+    "precision_at_5": 0.36,
+    "recall_at_5": 0.9
+  },
+  "interpretation": "All 40 answerable questions retrieved at least one labelled relevant chunk in the top five. Retrieval metrics exclude unanswerable questions from their answerable-evidence scoring denominators.",
+  "limitations": [
+    "Retrieval-only metrics; not answer-generation accuracy or human-graded faithfulness.",
+    "Aggregate summary only; per-question raw result rows were not available when this summary artifact was prepared.",
+    "Results are based on three synthetic PDFs and do not establish performance on a large real-world research-paper corpus."
+  ],
+  "provenance": "Metrics transcribed from the completed 50-question hybrid retrieval-only evaluation output previously shared by the project owner."
+}

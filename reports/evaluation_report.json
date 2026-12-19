@@ -1,0 +1,34 @@
+{
+  "benchmark": "RAGLens Source-Grounded Evaluation Benchmark",
+  "benchmark_version": "2.0.0",
+  "run_timestamp_utc": "2026-12-19T09:03:02.868189+00:00",
+  "total_questions": 50,
+  "answerable_questions": 40,
+  "unanswerable_questions": 10,
+  "top_k": 5,
+  "retrieval_mode": "hybrid",
+  "indexed_chunks": 12,
+  "completed_questions": 50,
+  "remaining_questions": 0,
+  "generation_run_paused_for_rate_limit": false,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "generation_provider": null,
+  "generation_model": null,
+  "retrieval": {
+    "hit_rate_at_k": 1.0,
+    "precision_at_k": 0.36000000000000004,
+    "recall_at_k": 0.9
+  },
+  "answer_correctness_proxy_answerable": null,
+  "abstention_accuracy_unanswerable": null,
+  "evidence_support_proxy_answerable": 0.85,
+  "citation_support_rate": null,
+  "mean_generation_seconds": null,
+  "notes": [
+    "Answer correctness is a required-term lexical proxy, not a human or LLM semantic judgement.",
+    "Evidence support proxy checks expected terms in retrieved text; it is not a full faithfulness judge.",
+    "Citation support checks whether any cited source ID maps to a labelled relevant source/page; it does not prove every claim is cited.",
+    "Precision/recall are chunk-level using labelled relevant source/page pairs; multiple chunks from one page can count as relevant.",
+    "Unanswerable questions may retrieve topically related pages; abstention is assessed separately from retrieval hit rate."
+  ]
+}

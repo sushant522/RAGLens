@@ -1,0 +1,10 @@
+metric,value,unit,scope
+question_count,50,questions,total benchmark size
+answerable_question_count,40,questions,used in answerable-evidence retrieval scoring
+unanswerable_question_count,10,questions,not included in answerable-evidence retrieval metric denominators
+hit_rate_at_5,1.000,score,hybrid retrieval-only benchmark
+precision_at_5,0.360,score,hybrid retrieval-only benchmark
+recall_at_5,0.900,score,hybrid retrieval-only benchmark
+retrieval_mode,hybrid,text,FAISS semantic plus BM25 keyword with RRF
+corpus_document_count,3,documents,synthetic PDF test corpus
+full_generation_evaluation_completed,false,boolean,50-question generation evaluation stopped due to provider rate limits

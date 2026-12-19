@@ -1,46 +1,35 @@
-
-# Virtual environment
+# Virtual environments
 venv/
 .venv/
 
-# Environment variables and secrets
+# Secrets and environment files
 .env
 .env.*
 !.env.example
 
-# Python cache
+# Python cache and test artifacts
 __pycache__/
 *.py[cod]
 *.pyo
-
-# Testing
 .pytest_cache/
 .coverage
 htmlcov/
 
-# Jupyter
-.ipynb_checkpoints/
-
-# IDE and operating system
+# Editors and operating systems
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
 
-# Logs
+# Logs and temporary files
 *.log
-
-# Generated vector indexes
-data/index/
-
-# Temporary files
 *.tmp
 *.temp
 
-# Evaluation outputs
-reports/
-.env
-venv/
-__pycache__/
-.pytest_cache/
-*.py[cod]
+# Keep reviewed evaluation outputs; ignore other generated reports
+reports/*
+!reports/
+!reports/evaluation_report.json
+!reports/evaluation_results.csv
+!reports/retrieval_benchmark_summary.json
+!reports/retrieval_benchmark_summary.csv
