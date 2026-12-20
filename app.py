@@ -91,6 +91,26 @@ def add_styles() -> None:
             padding-top: 1.4rem;
         }
 
+        [data-testid="stSidebar"] h1,
+        [data-testid="stSidebar"] h2,
+        [data-testid="stSidebar"] h3,
+        [data-testid="stSidebar"] h4,
+        [data-testid="stSidebar"] [data-testid="stMarkdownContainer"] h1,
+        [data-testid="stSidebar"] [data-testid="stMarkdownContainer"] h2,
+        [data-testid="stSidebar"] [data-testid="stMarkdownContainer"] h3,
+        [data-testid="stSidebar"] [data-testid="stMarkdownContainer"] h4 {
+            color: #172033 !important;
+            opacity: 1 !important;
+            -webkit-text-fill-color: #172033 !important;
+        }
+
+        [data-testid="stSidebar"] label,
+        [data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p,
+        [data-testid="stSidebar"] [data-testid="stCaptionContainer"] p {
+            color: #43516a !important;
+            opacity: 1 !important;
+        }
+
         h1, h2, h3 {
             font-family: 'Manrope', sans-serif;
             color: var(--ink);
@@ -270,13 +290,51 @@ def add_styles() -> None:
             font-weight: 800;
         }
 
+        .abstention-message {
+            background: transparent !important;
+            background-color: transparent !important;
+            color: #172033 !important;
+            -webkit-text-fill-color: #172033 !important;
+            border: none !important;
+            box-shadow: none !important;
+            border-radius: 0 !important;
+            padding: 0.35rem 0 !important;
+            margin: 0.25rem 0 0.75rem !important;
+            font-size: 1rem;
+            line-height: 1.6;
+            font-weight: 600;
+        }
+
         .answer-label {
-            color: #718096;
+            color: #34435d !important;
+            -webkit-text-fill-color: #34435d !important;
+            opacity: 1 !important;
             text-transform: uppercase;
             letter-spacing: 0.1em;
-            font-size: 0.68rem;
+            font-size: 0.72rem;
             font-weight: 800;
-            margin-bottom: 0.45rem;
+            margin-bottom: 0.55rem;
+        }
+
+        /* Improve contrast for generated abstention messages and other alerts. */
+        [data-testid="stAlert"],
+        [data-testid="stAlert"] > div,
+        [data-testid="stAlert"] p,
+        [data-testid="stAlert"] span {
+            color: #172033 !important;
+            -webkit-text-fill-color: #172033 !important;
+            opacity: 1 !important;
+        }
+
+        [data-testid="stAlert"] {
+            background: #fff4e5 !important;
+            border: 1px solid #f0c987 !important;
+            border-radius: 12px !important;
+        }
+
+        [data-testid="stAlert"] svg {
+            color: #9a5b00 !important;
+            fill: #9a5b00 !important;
         }
 
         div[data-testid="stForm"] {
@@ -303,6 +361,8 @@ def add_styles() -> None:
             border-radius: 12px;
             border-color: #dce4f0;
             background: #fbfcff;
+            color: #172033 !important;
+            -webkit-text-fill-color: #172033 !important;
         }
 
         .stButton > button,
@@ -621,7 +681,13 @@ with ask_tab:
                     unsafe_allow_html=True,
                 )
                 if result.get("abstained"):
-                    st.warning(result.get("answer", "The documents do not provide enough information to answer this question."))
+                    abstention_text = html.escape(
+                        result.get("answer", "The documents do not provide enough information to answer this question.")
+                    )
+                    st.markdown(
+                        f'<div class="abstention-message">{abstention_text}</div>',
+                        unsafe_allow_html=True,
+                    )
                 else:
                     with st.container(border=True):
                         st.markdown(result.get("answer", "No answer was returned."))
