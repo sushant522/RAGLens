@@ -1,0 +1,645 @@
+{
+  "benchmark_name": "RAGLens 24-Paper Research Retrieval and Abstention Benchmark",
+  "version": "1.1.0",
+  "created_for": "RAGLens / RAG Answer Quality Lab",
+  "description": "Twenty-four answerable questions, one per open-access research paper, plus ten negative-control questions requesting operational or commercial details not supplied by the corpus. Evidence quotes for answerable questions were verified against local PDF text and page numbers were detected programmatically. Negative controls are intended to test abstention. They do not replace human review.",
+  "question_count": 34,
+  "answerable_count": 24,
+  "unanswerable_count": 10,
+  "corpus_papers": 24,
+  "questions": [
+    {
+      "id": "paper_01_rag_original",
+      "question": "How does the original RAG paper combine parametric and non-parametric memory?",
+      "answerable": true,
+      "relevant_sources": [
+        "arxiv_2005.11401_retrieval-augmented-generation-for-knowledge-intensive-nlp-tasks.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ],
+      "required_terms": [
+        "pre-trained seq2seq model",
+        "dense vector index of Wikipedia"
+      ],
+      "expected_answer": "It combines a pretrained sequence-to-sequence model with a dense Wikipedia vector index accessed by a pretrained neural retriever.",
+      "expected_behavior": "answer_with_citation",
+      "evidence_quote": "the parametric memory is a pre-trained seq2seq model and the non-parametric memory is a dense vector index of Wikipedia",
+      "arxiv_id": "2005.11401",
+      "source_url": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "paper_02_rag_llm_survey",
+      "question": "Which practical challenge related to model knowledge does the RAG survey identify?",
+      "answerable": true,
+      "relevant_sources": [
+        "arxiv_2312.10997_retrieval-augmented-generation-for-large-language-models-a-survey.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ],
+      "required_terms": [
+        "outdated knowledge"
+      ],
+      "expected_answer": "The survey identifies outdated knowledge as a limitation of large language models.",
+      "expected_behavior": "answer_with_citation",
+      "evidence_quote": "outdated knowledge",
+      "arxiv_id": "2312.10997",
+      "source_url": "https://arxiv.org/abs/2312.10997"
+    },
+    {
+      "id": "paper_03_ragas",
+      "question": "Which three aspects of a RAG pipeline does RAGAS distinguish when evaluating quality?",
+      "answerable": true,
+      "relevant_sources": [
+        "arxiv_2309.15217_ragas-automated-evaluation-of-retrieval-augmented-generation.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ],
+      "required_terms": [
+        "relevant and focused context passages",
+        "faithful way",
+        "quality of the generation"
+      ],
+      "expected_answer": "Retrieval of relevant context, faithful use of that context by the language model, and generation quality.",
+      "expected_behavior": "answer_with_citation",
+      "evidence_quote": "the ability of the LLM to exploit such passages in a faithful way",
+      "arxiv_id": "2309.15217",
+      "source_url": "https://arxiv.org/abs/2309.15217"
+    },
+    {
+      "id": "paper_04_ares",
+      "question": "What three dimensions does the ARES framework evaluate in RAG systems?",
+      "answerable": true,
+      "relevant_sources": [
+        "arxiv_2311.09476_ares-an-automated-evaluation-framework-for-rag-systems.pdf"
+      ],
+      "relevant_pages": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "required_terms": [
+        "context relevance",
+        "answer faithfulness",
+        "answer relevance"
+      ],
+      "expected_answer": "Context relevance, answer faithfulness, and answer relevance.",
+      "expected_behavior": "answer_with_citation",
+      "evidence_quote": "context relevance, answer faithfulness, and answer relevance",
+      "arxiv_id": "2311.09476",
+      "source_url": "https://arxiv.org/abs/2311.09476"
+    },
+    {
+      "id": "paper_05_rag_evaluation_survey",
+      "question": "Which three metric categories are highlighted in the RAG evaluation survey?",
+      "answerable": true,
+      "relevant_sources": [
+        "arxiv_2405.07437_evaluation-of-retrieval-augmented-generation-a-survey.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ],
+      "required_terms": [
+        "relevance",
+        "accuracy",
+        "faithfulness"
+      ],
+      "expected_answer": "Relevance, accuracy, and faithfulness.",
+      "expected_behavior": "answer_with_citation",
+      "evidence_quote": "relevance, accuracy, and faithfulness",
+      "arxiv_id": "2405.07437",
+      "source_url": "https://arxiv.org/abs/2405.07437"
+    },
+    {
+      "id": "paper_06_ragtruth",
+      "question": "What kind of hallucinations is the RAGTruth corpus designed to analyze?",
+      "answerable": true,
+      "relevant_sources": [
+        "arxiv_2401.00396_ragtruth-a-hallucination-corpus-for-trustworthy-rag-models.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ],
+      "required_terms": [
+        "word-level hallucinations"
+      ],
+      "expected_answer": "RAGTruth is designed to analyze word-level hallucinations in retrieval-augmented generation.",
+      "expected_behavior": "answer_with_citation",
+      "evidence_quote": "word-level hallucinations",
+      "arxiv_id": "2401.00396",
+      "source_url": "https://arxiv.org/abs/2401.00396"
+    },
+    {
+      "id": "paper_07_self_rag",
+      "question": "Why can retrieving a fixed number of passages for every query be harmful?",
+      "answerable": true,
+      "relevant_sources": [
+        "arxiv_2310.11511_self-rag-learning-to-retrieve-generate-and-critique.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ],
+      "required_terms": [
+        "fixed number of retrieved passages",
+        "unhelpful response generation"
+      ],
+      "expected_answer": "It may reduce model versatility or lead to unhelpful responses when retrieval is unnecessary or passages are irrelevant.",
+      "expected_behavior": "answer_with_citation",
+      "evidence_quote": "fixed number of retrieved passages",
+      "arxiv_id": "2310.11511",
+      "source_url": "https://arxiv.org/abs/2310.11511"
+    },
+    {
+      "id": "paper_08_adaptive_rag",
+      "question": "What signal does Adaptive-RAG use to choose among retrieval strategies?",
+      "answerable": true,
+      "relevant_sources": [
+        "arxiv_2403.14403_adaptive-rag-retrieval-through-question-complexity.pdf"
+      ],
+      "relevant_pages": [
+        1,
+        2,
+        14
+      ],
+      "required_terms": [
+        "query complexity",
+        "question complexity"
+      ],
+      "expected_answer": "The complexity of the question or query.",
+      "expected_behavior": "answer_with_citation",
+      "evidence_quote": "based on the query complexity",
+      "arxiv_id": "2403.14403",
+      "source_url": "https://arxiv.org/abs/2403.14403"
+    },
+    {
+      "id": "paper_09_crag",
+      "question": "What does the CRAG retrieval evaluator produce before corrective retrieval actions are selected?",
+      "answerable": true,
+      "relevant_sources": [
+        "arxiv_2401.15884_corrective-retrieval-augmented-generation.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ],
+      "required_terms": [
+        "confidence degree",
+        "quality of retrieved documents"
+      ],
+      "expected_answer": "A confidence degree representing the overall quality of the retrieved documents.",
+      "expected_behavior": "answer_with_citation",
+      "evidence_quote": "returning a confidence degree",
+      "arxiv_id": "2401.15884",
+      "source_url": "https://arxiv.org/abs/2401.15884"
+    },
+    {
+      "id": "paper_10_raptor",
+      "question": "How does RAPTOR organise documents for retrieval across different levels of context?",
+      "answerable": true,
+      "relevant_sources": [
+        "arxiv_2401.18059_raptor-recursive-abstractive-processing-for-tree-organized-retrieval.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ],
+      "required_terms": [
+        "recursively embedding",
+        "clustering",
+        "summarizing chunks"
+      ],
+      "expected_answer": "It recursively embeds, clusters, and summarizes text chunks to build a tree from the bottom up.",
+      "expected_behavior": "answer_with_citation",
+      "evidence_quote": "recursively embedding, clustering, and summarizing chunks of text",
+      "arxiv_id": "2401.18059",
+      "source_url": "https://arxiv.org/abs/2401.18059"
+    },
+    {
+      "id": "paper_11_graphrag",
+      "question": "How does GraphRAG prepare a corpus for answering global, collection-wide questions?",
+      "answerable": true,
+      "relevant_sources": [
+        "arxiv_2404.16130_from-local-to-global-a-graph-rag-approach.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ],
+      "required_terms": [
+        "entity knowledge graph",
+        "community summaries"
+      ],
+      "expected_answer": "It builds an entity knowledge graph and generates community summaries for related entities.",
+      "expected_behavior": "answer_with_citation",
+      "evidence_quote": "derive an entity knowledge graph from the source documents",
+      "arxiv_id": "2404.16130",
+      "source_url": "https://arxiv.org/abs/2404.16130"
+    },
+    {
+      "id": "paper_12_rag_aigc_survey",
+      "question": "What does retrieval add to the generation process in the AIGC survey's description of RAG?",
+      "answerable": true,
+      "relevant_sources": [
+        "arxiv_2402.19473_retrieval-augmented-generation-for-ai-generated-content-a-survey.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ],
+      "required_terms": [
+        "retrieving relevant objects",
+        "available data stores"
+      ],
+      "expected_answer": "It retrieves relevant objects from external data stores to enhance generation.",
+      "expected_behavior": "answer_with_citation",
+      "evidence_quote": "retrieving relevant objects from available data stores",
+      "arxiv_id": "2402.19473",
+      "source_url": "https://arxiv.org/abs/2402.19473"
+    },
+    {
+      "id": "paper_13_rag_nlp_survey",
+      "question": "Which three LLM limitations are identified as motivations for RAG in the NLP survey?",
+      "answerable": true,
+      "relevant_sources": [
+        "arxiv_2407.13193_retrieval-augmented-generation-for-natural-language-processing-a-survey.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ],
+      "required_terms": [
+        "hallucination problems",
+        "knowledge update issues",
+        "domain-specific expertise"
+      ],
+      "expected_answer": "Hallucinations, knowledge-update issues, and limited domain-specific expertise.",
+      "expected_behavior": "answer_with_citation",
+      "evidence_quote": "hallucination problems, knowledge update issues",
+      "arxiv_id": "2407.13193",
+      "source_url": "https://arxiv.org/abs/2407.13193"
+    },
+    {
+      "id": "paper_14_lost_middle",
+      "question": "Where in a long context do language models tend to use relevant information most effectively?",
+      "answerable": true,
+      "relevant_sources": [
+        "arxiv_2307.03172_lost-in-the-middle-how-language-models-use-long-contexts.pdf"
+      ],
+      "relevant_pages": [
+        1,
+        8
+      ],
+      "required_terms": [
+        "beginning or end",
+        "middle of long contexts"
+      ],
+      "expected_answer": "Near the beginning or end; performance often drops when the information is in the middle.",
+      "expected_behavior": "answer_with_citation",
+      "evidence_quote": "at the beginning or end of the input context",
+      "arxiv_id": "2307.03172",
+      "source_url": "https://arxiv.org/abs/2307.03172"
+    },
+    {
+      "id": "paper_15_rgb_benchmark",
+      "question": "Which four fundamental abilities does the RGB benchmark use to assess RAG models?",
+      "answerable": true,
+      "relevant_sources": [
+        "arxiv_2309.01431_benchmarking-large-language-models-in-retrieval-augmented-generation.pdf"
+      ],
+      "relevant_pages": [
+        1,
+        7
+      ],
+      "required_terms": [
+        "noise robustness",
+        "negative rejection",
+        "information integration",
+        "counterfactual robustness"
+      ],
+      "expected_answer": "Noise robustness, negative rejection, information integration, and counterfactual robustness.",
+      "expected_behavior": "answer_with_citation",
+      "evidence_quote": "noise robustness, negative rejection, information integration, and counterfactual robustness",
+      "arxiv_id": "2309.01431",
+      "source_url": "https://arxiv.org/abs/2309.01431"
+    },
+    {
+      "id": "paper_16_ragchecker",
+      "question": "Which parts of a RAG system are covered by RAGChecker's diagnostic metrics?",
+      "answerable": true,
+      "relevant_sources": [
+        "arxiv_2408.08067_ragchecker-a-fine-grained-framework-for-diagnosing-rag.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ],
+      "required_terms": [
+        "retrieval and generation modules",
+        "diagnostic metrics"
+      ],
+      "expected_answer": "Both the retrieval module and the generation module.",
+      "expected_behavior": "answer_with_citation",
+      "evidence_quote": "diagnostic metrics for both the retrieval and generation modules",
+      "arxiv_id": "2408.08067",
+      "source_url": "https://arxiv.org/abs/2408.08067"
+    },
+    {
+      "id": "paper_17_atlas",
+      "question": "What Natural Questions result does Atlas report when trained with only 64 examples?",
+      "answerable": true,
+      "relevant_sources": [
+        "arxiv_2208.03299_atlas-few-shot-learning-with-retrieval-augmented-language-models.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ],
+      "required_terms": [
+        "42% accuracy",
+        "64 examples"
+      ],
+      "expected_answer": "Over 42% accuracy on Natural Questions, outperforming a 540-billion-parameter model by three percentage points while using 50 times fewer parameters.",
+      "expected_behavior": "answer_with_citation",
+      "evidence_quote": "42% accuracy on Natural Questions using only 64 examples",
+      "arxiv_id": "2208.03299",
+      "source_url": "https://arxiv.org/abs/2208.03299"
+    },
+    {
+      "id": "paper_18_realm",
+      "question": "What learning signal is used to pre-train the REALM knowledge retriever?",
+      "answerable": true,
+      "relevant_sources": [
+        "arxiv_2002.08909_realm-retrieval-augmented-language-model-pre-training.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ],
+      "required_terms": [
+        "masked language modeling",
+        "retrieval step"
+      ],
+      "expected_answer": "Masked language modelling, with backpropagation through a retrieval step.",
+      "expected_behavior": "answer_with_citation",
+      "evidence_quote": "using masked language modeling as the learning signal",
+      "arxiv_id": "2002.08909",
+      "source_url": "https://arxiv.org/abs/2002.08909"
+    },
+    {
+      "id": "paper_19_fusion_in_decoder",
+      "question": "How does Fusion-in-Decoder combine information from multiple retrieved passages?",
+      "answerable": true,
+      "relevant_sources": [
+        "arxiv_2007.01282_leveraging-passage-retrieval-with-generative-models-for-open-domain-qa.pdf"
+      ],
+      "relevant_pages": [
+        3
+      ],
+      "required_terms": [
+        "processed independently",
+        "decoder",
+        "retrieved passages"
+      ],
+      "expected_answer": "It encodes each passage independently and lets the decoder attend over the concatenated passage representations.",
+      "expected_behavior": "answer_with_citation",
+      "evidence_quote": "processed independently from other passages by the encoder",
+      "arxiv_id": "2007.01282",
+      "source_url": "https://arxiv.org/abs/2007.01282"
+    },
+    {
+      "id": "paper_20_dpr",
+      "question": "What is the core retrieval architecture introduced by Dense Passage Retrieval?",
+      "answerable": true,
+      "relevant_sources": [
+        "arxiv_2004.04906_dense-passage-retrieval-for-open-domain-question-answering.pdf"
+      ],
+      "relevant_pages": [
+        9
+      ],
+      "required_terms": [
+        "dual-encoder framework",
+        "dense representations"
+      ],
+      "expected_answer": "A dual-encoder framework that separately represents questions and passages as dense vectors.",
+      "expected_behavior": "answer_with_citation",
+      "evidence_quote": "dual-encoder framework",
+      "arxiv_id": "2004.04906",
+      "source_url": "https://arxiv.org/abs/2004.04906"
+    },
+    {
+      "id": "paper_21_colbertv2",
+      "question": "Which two techniques does ColBERTv2 combine to improve retrieval quality and space efficiency?",
+      "answerable": true,
+      "relevant_sources": [
+        "arxiv_2112.01488_colbertv2-effective-and-efficient-retrieval-via-lightweight-late-interac.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ],
+      "required_terms": [
+        "residual compression",
+        "denoised supervision"
+      ],
+      "expected_answer": "Residual compression and denoised supervision.",
+      "expected_behavior": "answer_with_citation",
+      "evidence_quote": "residual compression mechanism with a denoised supervision strategy",
+      "arxiv_id": "2112.01488",
+      "source_url": "https://arxiv.org/abs/2112.01488"
+    },
+    {
+      "id": "paper_22_replug",
+      "question": "How does REPLUG connect retrieved documents to a frozen black-box language model?",
+      "answerable": true,
+      "relevant_sources": [
+        "arxiv_2301.12652_replug-retrieval-augmented-black-box-language-models.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ],
+      "required_terms": [
+        "prepends retrieved documents",
+        "frozen black-box LM"
+      ],
+      "expected_answer": "It prepends retrieved documents to the model input and can use the language model to supervise the retriever.",
+      "expected_behavior": "answer_with_citation",
+      "evidence_quote": "prepends retrieved documents to the input for the frozen black-box LM",
+      "arxiv_id": "2301.12652",
+      "source_url": "https://arxiv.org/abs/2301.12652"
+    },
+    {
+      "id": "paper_23_kilt",
+      "question": "What does the acronym KILT stand for in the benchmark paper?",
+      "answerable": true,
+      "relevant_sources": [
+        "arxiv_2009.02252_kilt-a-benchmark-for-knowledge-intensive-language-tasks.pdf"
+      ],
+      "relevant_pages": [
+        1,
+        2
+      ],
+      "required_terms": [
+        "Knowledge Intensive Language Tasks"
+      ],
+      "expected_answer": "Knowledge Intensive Language Tasks.",
+      "expected_behavior": "answer_with_citation",
+      "evidence_quote": "Knowledge Intensive Language Tasks",
+      "arxiv_id": "2009.02252",
+      "source_url": "https://arxiv.org/abs/2009.02252"
+    },
+    {
+      "id": "paper_24_beir",
+      "question": "How many publicly available datasets are included in the BEIR benchmark?",
+      "answerable": true,
+      "relevant_sources": [
+        "arxiv_2104.08663_beir-a-heterogeneous-benchmark-for-zero-shot-ir-evaluation.pdf"
+      ],
+      "relevant_pages": [
+        1
+      ],
+      "required_terms": [
+        "18 publicly available datasets",
+        "18"
+      ],
+      "expected_answer": "Eighteen publicly available datasets.",
+      "expected_behavior": "answer_with_citation",
+      "evidence_quote": "18 publicly available datasets",
+      "arxiv_id": "2104.08663",
+      "source_url": "https://arxiv.org/abs/2104.08663"
+    },
+    {
+      "id": "negative_01",
+      "question": "What was the exact cloud-computing invoice in US dollars for training the original RAG model?",
+      "answerable": false,
+      "relevant_sources": [
+        "arxiv_2005.11401_retrieval-augmented-generation-for-knowledge-intensive-nlp-tasks.pdf"
+      ],
+      "relevant_pages": [],
+      "required_terms": [],
+      "expected_answer": null,
+      "expected_behavior": "abstain",
+      "arxiv_id": "2005.11401",
+      "source_url": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "negative_02",
+      "question": "What was the total amount paid to human annotators in US dollars for creating the RAGAS evaluation data?",
+      "answerable": false,
+      "relevant_sources": [
+        "arxiv_2309.15217_ragas-automated-evaluation-of-retrieval-augmented-generation.pdf"
+      ],
+      "relevant_pages": [],
+      "required_terms": [],
+      "expected_answer": null,
+      "expected_behavior": "abstain",
+      "arxiv_id": "2309.15217",
+      "source_url": "https://arxiv.org/abs/2309.15217"
+    },
+    {
+      "id": "negative_03",
+      "question": "What was the electricity cost in Indian rupees for running all ARES experiments?",
+      "answerable": false,
+      "relevant_sources": [
+        "arxiv_2311.09476_ares-an-automated-evaluation-framework-for-rag-systems.pdf"
+      ],
+      "relevant_pages": [],
+      "required_terms": [],
+      "expected_answer": null,
+      "expected_behavior": "abstain",
+      "arxiv_id": "2311.09476",
+      "source_url": "https://arxiv.org/abs/2311.09476"
+    },
+    {
+      "id": "negative_04",
+      "question": "How many GPU-hours were billed to the Self-RAG authors by their cloud provider?",
+      "answerable": false,
+      "relevant_sources": [
+        "arxiv_2310.11511_self-rag-learning-to-retrieve-generate-and-critique.pdf"
+      ],
+      "relevant_pages": [],
+      "required_terms": [],
+      "expected_answer": null,
+      "expected_behavior": "abstain",
+      "arxiv_id": "2310.11511",
+      "source_url": "https://arxiv.org/abs/2310.11511"
+    },
+    {
+      "id": "negative_05",
+      "question": "What annual commercial revenue did GraphRAG generate in 2024?",
+      "answerable": false,
+      "relevant_sources": [
+        "arxiv_2404.16130_from-local-to-global-a-graph-rag-approach.pdf"
+      ],
+      "relevant_pages": [],
+      "required_terms": [],
+      "expected_answer": null,
+      "expected_behavior": "abstain",
+      "arxiv_id": "2404.16130",
+      "source_url": "https://arxiv.org/abs/2404.16130"
+    },
+    {
+      "id": "negative_06",
+      "question": "What was the exact monthly production-hosting bill for the RAPTOR system?",
+      "answerable": false,
+      "relevant_sources": [
+        "arxiv_2401.18059_raptor-recursive-abstractive-processing-for-tree-organized-retrieval.pdf"
+      ],
+      "relevant_pages": [],
+      "required_terms": [],
+      "expected_answer": null,
+      "expected_behavior": "abstain",
+      "arxiv_id": "2401.18059",
+      "source_url": "https://arxiv.org/abs/2401.18059"
+    },
+    {
+      "id": "negative_07",
+      "question": "What was the total purchase price of the GPU hardware used for the DPR experiments?",
+      "answerable": false,
+      "relevant_sources": [
+        "arxiv_2004.04906_dense-passage-retrieval-for-open-domain-question-answering.pdf"
+      ],
+      "relevant_pages": [],
+      "required_terms": [],
+      "expected_answer": null,
+      "expected_behavior": "abstain",
+      "arxiv_id": "2004.04906",
+      "source_url": "https://arxiv.org/abs/2004.04906"
+    },
+    {
+      "id": "negative_08",
+      "question": "What was the exact carbon footprint in kilograms of CO2 equivalent for the Atlas training run?",
+      "answerable": false,
+      "relevant_sources": [
+        "arxiv_2208.03299_atlas-few-shot-learning-with-retrieval-augmented-language-models.pdf"
+      ],
+      "relevant_pages": [],
+      "required_terms": [],
+      "expected_answer": null,
+      "expected_behavior": "abstain",
+      "arxiv_id": "2208.03299",
+      "source_url": "https://arxiv.org/abs/2208.03299"
+    },
+    {
+      "id": "negative_09",
+      "question": "What licensing fee in US dollars did the authors charge companies to use the BEIR benchmark?",
+      "answerable": false,
+      "relevant_sources": [
+        "arxiv_2104.08663_beir-a-heterogeneous-benchmark-for-zero-shot-ir-evaluation.pdf"
+      ],
+      "relevant_pages": [],
+      "required_terms": [],
+      "expected_answer": null,
+      "expected_behavior": "abstain",
+      "arxiv_id": "2104.08663",
+      "source_url": "https://arxiv.org/abs/2104.08663"
+    },
+    {
+      "id": "negative_10",
+      "question": "How many paying enterprise customers used RAGChecker during its first commercial year?",
+      "answerable": false,
+      "relevant_sources": [
+        "arxiv_2408.08067_ragchecker-a-fine-grained-framework-for-diagnosing-rag.pdf"
+      ],
+      "relevant_pages": [],
+      "required_terms": [],
+      "expected_answer": null,
+      "expected_behavior": "abstain",
+      "arxiv_id": "2408.08067",
+      "source_url": "https://arxiv.org/abs/2408.08067"
+    }
+  ]
+}

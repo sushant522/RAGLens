@@ -1,0 +1,35 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+.venv/
+
+# Python and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Keep only final submission reports
+reports/*
+!reports/
+!reports/FINAL_RAGLENS_EVALUATION.md
+!reports/research_evaluation/
+!reports/research_evaluation/evaluation_results.csv
+!reports/research_evaluation/evaluation_report.json
+!reports/research_evaluation/failure_analysis.md

@@ -1,0 +1,20 @@
+# PDF extraction and chunking
+PyMuPDF>=1.24.0
+langchain-text-splitters>=0.2.0
+
+# Local embeddings and vector search
+sentence-transformers>=3.0.0
+faiss-cpu>=1.8.0
+
+# Streamlit application and data handling
+streamlit>=1.40.0
+numpy>=1.26.0
+pandas>=2.2.0
+plotly>=5.24.0
+
+# Configuration and Groq generation
+python-dotenv>=1.0.0
+groq>=0.11.0
+
+# Tests
+pytest>=8.0.0

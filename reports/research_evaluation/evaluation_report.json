@@ -1,0 +1,42 @@
+{
+  "benchmark": "RAGLens 24-Paper Research Retrieval and Abstention Benchmark",
+  "benchmark_version": "1.1.0",
+  "run_timestamp_utc": "2026-12-20T04:59:32.216511+00:00",
+  "total_questions": 34,
+  "answerable_questions": 24,
+  "unanswerable_questions": 10,
+  "completed_answerable_questions": 24,
+  "completed_unanswerable_questions": 10,
+  "top_k": 5,
+  "retrieval_mode": "hybrid",
+  "indexed_chunks": 3045,
+  "completed_questions": 34,
+  "remaining_questions": 0,
+  "generation_run_paused_for_rate_limit": false,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "generation_provider": "groq",
+  "generation_model": "openai/gpt-oss-120b",
+  "generation_models_used": [
+    "openai/gpt-oss-120b"
+  ],
+  "retrieval": {
+    "hit_rate_at_k": 0.4166666666666667,
+    "precision_at_k": 0.14166666666666666,
+    "recall_at_k": 0.08120555973816843
+  },
+  "answer_correctness_proxy_answerable": 0.4166666666666667,
+  "abstention_accuracy_unanswerable": 1.0,
+  "evidence_support_proxy_answerable": 0.625,
+  "answer_faithfulness_lexical_proxy": 1.0,
+  "mean_supported_claim_ratio": 1.0,
+  "faithfulness_method": "lexical_overlap_proxy_not_semantic_entailment",
+  "citation_support_rate": 0.14705882352941177,
+  "mean_generation_seconds": 1.1846323529411764,
+  "notes": [
+    "Answer correctness is a required-term lexical proxy, not a human or LLM semantic judgement.",
+    "Evidence support proxy checks expected terms in retrieved text; it is not a full faithfulness judge.",
+    "Citation support checks whether any cited source ID maps to a labelled relevant source/page; it does not prove every claim is cited.",
+    "Precision/recall are chunk-level using labelled relevant source/page pairs; multiple chunks from one page can count as relevant.",
+    "Unanswerable questions may retrieve topically related pages; abstention is assessed separately from retrieval hit rate."
+  ]
+}
