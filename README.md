@@ -15,7 +15,7 @@ RAGLens is a reproducible Retrieval-Augmented Generation (RAG) application. It p
 | Public repository and run instructions | This README |
 | Evaluation results | `reports/research_evaluation/evaluation_results.csv` and `evaluation_report.json` |
 | Failure analysis | `reports/research_evaluation/failure_analysis.md` |
-| Submission explanation and AI disclosure | `SUBMISSION_WRITEUP.md` and `AI_ASSISTANCE_AND_HONESTY.md` |
+| Submission explanation | `SUBMISSION_WRITEUP.md` |
 
 ## Architecture
 
@@ -37,7 +37,6 @@ RAGLens/
 ├── README.md
 ├── .env.example
 ├── .gitignore
-├── AI_ASSISTANCE_AND_HONESTY.md
 ├── SUBMISSION_WRITEUP.md
 ├── src/
 │   ├── embeddings/
